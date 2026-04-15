@@ -1,0 +1,122 @@
+.checkout-page{
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+.breadcrumb{
+font-size:14px;
+color:#777;
+margin-bottom:30px;
+}
+
+.checkout-container{
+display:flex;
+gap:80px;
+}
+
+/* LEFT */
+
+.billing{
+width:50%;
+}
+
+.billing h2{
+margin-bottom:20px;
+}
+
+.billing input{
+width:100%;
+padding:12px;
+margin-bottom:16px;
+border:1px solid #ddd;
+outline:none;
+}
+.save-info input{
+    margin-left: -500px;
+}
+.save-info{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:13px;
+}
+
+/* RIGHT */
+
+.order{
+width:40%;
+}
+
+.order-product{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+
+.order-left{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.order-left img{
+width:40px;
+}
+
+.order-row{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+.total{
+font-weight:600;
+}
+
+/* PAYMENT */
+
+.payment{
+margin-top:20px;
+}
+
+.cards img{
+width:40px;
+margin-right:8px;
+}
+
+/* COUPON */
+
+.coupon{
+display:flex;
+margin-top:20px;
+}
+
+.coupon input{
+flex:1;
+padding:10px;
+border:1px solid #ccc;
+}
+
+.bank-coupon-btn{
+background:#db4444;
+color:white;
+border:none;
+padding:10px 20px;
+margin-left:10px;
+cursor:pointer;
+}
+
+/* ORDER BUTTON */
+
+.order-btn{
+width:200px;
+margin-top:20px;
+background:#db4444;
+color:white;
+border:none;
+padding:12px;
+cursor:pointer;
+}

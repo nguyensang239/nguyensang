@@ -1,0 +1,174 @@
+/* ===== CART PAGE ===== */
+
+.cart-page{
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+/* breadcrumb */
+
+.breadcrumb{
+font-size:14px;
+color:#777;
+margin-bottom:30px;
+}
+
+/* ===== TABLE ===== */
+
+.cart-table{
+width:100%;
+border-top:1px solid #eee;
+}
+
+.cart-head{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+padding:15px 0;
+font-weight:500;
+border-bottom:1px solid #eee;
+}
+
+.cart-row{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+align-items:center;
+padding:20px 0;
+border-bottom:1px solid #f0f0f0;
+}
+
+.cart-product{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.cart-product img{
+width:60px;
+}
+
+/* ===== QUANTITY ===== */
+
+.cart-qty{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.cart-qty button{
+width:30px;
+height:30px;
+border:1px solid #ccc;
+background:white;
+cursor:pointer;
+}
+
+/* ===== BUTTON AREA ===== */
+
+.cart-actions{
+display:flex;
+justify-content:space-between;
+margin-top:30px;
+}
+
+/* RETURN SHOP */
+
+.return-shop{
+padding:12px 28px;
+border:1px solid #999;
+background:#fff;
+cursor:pointer;
+transition:0.3s;
+}
+
+.return-shop:hover{
+background:#f5f5f5;
+}
+
+/* UPDATE CART */
+
+.update-cart{
+padding:12px 28px;
+border:1px solid #999;
+background:#fff;
+cursor:pointer;
+transition:0.3s;
+}
+
+.update-cart:hover{
+background:#f5f5f5;
+}
+
+/* ===== BOTTOM AREA ===== */
+
+.cart-bottom{
+display:flex;
+justify-content:space-between;
+margin-top:40px;
+}
+
+/* COUPON */
+
+.coupon input{
+    width: 260px;
+   height: 50px;
+border:1px solid #ccc;
+
+}
+.cart-page .coupon input{
+width:220px;
+height:40px;
+padding:0 10px;
+border:1px solid #ccc;
+}
+
+.cart-coupon-btn{
+   width: 260px;
+   height: 50px;
+background:#db4444;
+color:white;
+border:none;
+padding:12px 20px;
+margin-left:10px;
+cursor:pointer;
+}
+
+.coupon-btn:hover{
+background:#c43838;
+}
+
+/* ===== CART TOTAL ===== */
+
+.cart-total{
+width:320px;
+border:1px solid #ccc;
+padding:25px;
+}
+
+.cart-total h3{
+margin-bottom:20px;
+}
+
+.total-row{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+/* CHECKOUT BUTTON */
+
+.checkout-btn{
+background:#db4444;
+color:white;
+border:none;
+padding:14px;
+width:100%;
+margin-top:20px;
+cursor:pointer;
+border-radius:4px;
+}
+
+.checkout-btn:hover{
+background:#c43838;
+}

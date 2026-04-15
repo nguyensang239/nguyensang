@@ -1,0 +1,108 @@
+/* HEADER */
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  
+  background:white;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:700;
+}
+
+.nav{
+  display:flex;
+  gap:40px;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#333;
+  cursor:pointer;
+}
+
+
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+/* SEARCH */
+
+.search{
+  background:#f5f5f5;
+  padding:8px 12px;
+  border-radius:4px;
+  display:flex;
+  align-items:center;
+}
+
+.search input{
+  border:none;
+  outline:none;
+  background:none;
+  width:180px;
+}
+
+.search-icon{
+  font-size:14px;
+}
+
+/* ICONS */
+
+.icons{
+  display:flex;
+  gap:15px;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.user{
+  background:#db4444;
+  color:white;
+  border-radius:50%;
+  padding:5px 8px;
+}
+.user{
+cursor:pointer;
+font-size:20px;
+}
+
+/* MENU USER */
+
+.user-menu{
+position:absolute;
+top:65px;
+right:40px;
+
+background:#8a6ccf;
+color:white;
+
+padding:15px;
+border-radius:8px;
+
+width:200px;
+
+display:flex;
+flex-direction:column;
+gap:10px;
+
+font-size:14px;
+}
+
+.user-menu div{
+cursor:pointer;
+}
+
+.user-menu div:hover{
+opacity:0.8;
+}
+.header{
+position:relative;
+z-index:1000;
+}

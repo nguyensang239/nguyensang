@@ -1,0 +1,470 @@
+/* ===== HOME LAYOUT ===== */
+.home-container {
+  display: flex;
+  padding: 30px 80px;
+  gap: 40px;
+}
+
+
+/* ===== BANNER ===== */
+.banner {
+  background: #000;
+  color: #fff;
+  border-radius: 4px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.banner img {
+  width: 300px;
+}
+
+.banner-text span {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.banner-text h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.banner-text button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* ===== FLASH SALE ===== */
+.flash-sale {
+  margin-top: 50px;
+}
+
+.flash-sale h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* ===== PRODUCT LIST ===== */
+.product-list {
+  display: flex;
+  gap: 30px;
+}
+
+.product-card {
+  width: 220px;
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+.product-card h4 {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.price {
+  color: #db4444;
+  font-weight: bold;
+}
+
+.price span {
+  color: #999;
+
+  margin-left: 8px;
+  font-weight: normal;
+}
+/* ===== AUTH (REGISTER / LOGIN) ===== */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 80px;
+  gap: 80px;
+}
+
+/* ===== LEFT IMAGE ===== */
+.auth-image img {
+  width: 500px;
+  max-width: 100%;
+}
+
+/* ===== FORM ===== */
+.auth-form {
+  width: 360px;
+}
+
+.auth-form h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.auth-form p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* ===== INPUT ===== */
+.auth-form input {
+  width: 100%;
+  padding: 12px 0;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.auth-form input:focus {
+  border-bottom-color: #db4444;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #db4444;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* ===== GOOGLE BUTTON ===== */
+.google {
+  background: white;
+  color: #000;
+  border: 1px solid #ddd;
+  margin-top: 15px;
+}
+
+/* ===== LOGIN ACTIONS ===== */
+.login-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.forgot {
+  color: #db4444;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== SWITCH LINK ===== */
+.auth-form span {
+  color: #db4444;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .auth-container {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .auth-image img {
+    width: 350px;
+  }
+}
+/* ===== REGISTER PAGE ===== */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 120px;
+  padding: 80px 120px;
+}
+
+/* ===== LEFT IMAGE ===== */
+.auth-image {
+  background: #e7f5f7;
+  padding: 40px;
+  border-radius: 4px;
+}
+
+.auth-image img {
+  width: 420px;
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== FORM ===== */
+.auth-form {
+  width: 360px;
+}
+
+.auth-form h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.auth-form p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* ===== INPUT ===== */
+.auth-form input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 12px 0;
+  margin-bottom: 24px;
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-form input::placeholder {
+  color: #aaa;
+}
+
+.auth-form input:focus {
+  border-bottom-color: #db4444;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #db4444;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* ===== GOOGLE BUTTON ===== */
+.btn.google {
+  background: #fff;
+  color: #000;
+  border: 1px solid #ddd;
+  margin-top: 16px;
+}
+
+/* ===== LOGIN LINK ===== */
+.auth-form span {
+  color: #db4444;
+  cursor: pointer;
+}
+
+.auth-form p:last-child {
+  font-size: 14px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .auth-container {
+    flex-direction: column;
+    gap: 60px;
+    padding: 40px;
+  }
+
+  .auth-image img {
+    width: 919px;
+height: 706px;
+
+
+  }
+}
+/* ===== FOOTER ===== */
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 80px 120px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+}
+
+.footer-col h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.footer-sub {
+  font-weight: 500;
+  color: #fff;
+}
+
+.footer-desc {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* ===== EMAIL INPUT ===== */
+.footer-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #fff;
+  margin-top: 20px;
+}
+
+.footer-input input {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  outline: none;
+}
+
+.footer-input span {
+  padding: 10px 14px;
+  border-left: 1px solid #fff;
+  cursor: pointer;
+}
+
+/* ===== DOWNLOAD APP ===== */
+.footer-app {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.footer-app img {
+width: 80px;
+height: 80px;
+
+opacity: 1;
+
+}
+
+.footer-app div img {
+  width: 110px;
+height: 40px;
+opacity: 1;
+
+  display: block;
+  
+}
+
+/* ===== SOCIAL ===== */
+.footer-social {
+  display: flex;
+  gap: 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== HEADER ===== */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav span {
+  font-size: 14px;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav span:hover {
+  color: #db4444;
+}
+
+.nav .active {
+  font-weight: 500;
+}
+
+
+
+/* SEARCH */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  width: 250px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+.search-icon {
+  font-size: 14px;
+  cursor: pointer;
+}

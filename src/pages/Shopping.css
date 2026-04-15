@@ -1,0 +1,38 @@
+.shopping-page{
+padding:60px 120px;
+}
+
+.shopping-page h2{
+margin-bottom:30px;
+}
+
+.order-list{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.order-card{
+display:flex;
+gap:20px;
+border:1px solid #eee;
+padding:20px;
+align-items:center;
+}
+
+.order-card img{
+width:100px;
+height:100px;
+object-fit:contain;
+background:#f5f5f5;
+padding:10px;
+}
+
+.order-info h3{
+margin-bottom:10px;
+}
+
+.empty{
+font-size:18px;
+color:#777;
+}
